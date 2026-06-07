@@ -1,0 +1,1 @@
+from .kinit_service_product import KinitServiceProductParams

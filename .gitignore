@@ -1,0 +1,45 @@
+*/.idea
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+*.log
+logs/
+.env
+.venv
+venv/
+temp/
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Frontend build outputs
+kinit-admin/dist/
+kinit-admin/dist-pro/
+kinit-uni/unpackage/
+kinit-uni/node_modules/
+kinit-uni/node_modules.zip
+
+# Project artifacts
+*.zip
+环境.zip
+接口部分初始化失败的请点这里/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
